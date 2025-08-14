@@ -1,0 +1,230 @@
+TP N°2
+
+Profesor: Bazar Omar Alejandro
+Alumno: Alcázar Enzo Gabriel
+
+Parte 1: Modelos de Casos de Uso
+
+1. Definición Profunda de Caso de Uso
+Un caso de uso describe, desde la perspectiva externa, la secuencia de
+interacciones entre un usuario (actor) y el sistema para alcanzar un
+objetivo específico. No se centra en el diseño interno o en cómo está
+implementado el sistema, sino en lo que es visible y útil para el usuario.
+Esta visión externa es crucial en las primeras etapas de modelado
+porque permite entender claramente lo que el usuario necesita, sin
+distraerse con detalles técnicos que pueden cambiar más adelante.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+2. Propósito Esencial en el Contexto de Interacción
+El principal propósito del modelado de casos de uso es capturar y
+documentar los requisitos funcionales del sistema desde el punto de
+vista del usuario. Permite identificar cómo interactúan los diferentes
+actores con el sistema y qué funciones esperan obtener, asegurando
+que el desarrollo esté alineado con las necesidades reales y no con
+suposiciones del equipo técnico.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+3. Representación Gráfica y Simbolismo
+En UML, los casos de uso se representan como elipses que contienen
+el nombre de la funcionalidad. Los actores se dibujan como figuras de
+persona (stickman). La relación entre actor y caso de uso se indica con
+una línea recta sin flechas. En las etapas iniciales, el diagrama debe ser
+simple y de alto nivel, mostrando únicamente las funcionalidades
+principales y su relación con los actores para no generar complejidad
+innecesaria.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+4. Tipos y Roles de Actores
+● Actor humano: Personas que interactúan directamente con el
+sistema (ej. recepcionista médica).
+● Actores involucrados: quién participa.
+● Flujo básico: secuencia normal de pasos.
+● Flujos alternativos: qué pasa si ocurre una variación.
+Cada sección garantiza que el caso de uso esté completamente
+documentado y sea fácil de rastrear.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+5. Notación de Flechas y su Justificación
+En UML, los diagramas de casos de uso deben mostrar la relación 
+entre actores y casos de uso mediante líneas simples sin flechas. 
+Esto es porque dichas líneas representan una asociación (una participación 
+o interacción) y no un flujo de mensajes o control.
+
+Las flechas en UML tienen un significado formal: indican dirección del flujo 
+de mensajes o dependencia, lo cual es propio de otros diagramas como los de 
+secuencia o de comunicación.
+
+Si se colocaran flechas en un diagrama de casos de uso, se estaría transmitiendo 
+erróneamente que la interacción tiene un sentido unidireccional o que existe un 
+intercambio de mensajes controlado, lo que distorsionaría el significado real de 
+un caso de uso, que es bidireccional en la comunicación entre actor y sistema.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+6. Ampliación y Refinamiento de Detalles en Casos de Uso
+El diagrama de casos de uso es intencionalmente simple y general. Para comprender 
+mejor lo que ocurre dentro de cada caso de uso, se pueden emplear los siguientes 
+métodos:
+
+● Descripción textual simple
+Un párrafo o lista breve que explique el flujo básico del caso de uso, los actores 
+involucrados y el objetivo final. Útil para comunicar la idea sin sobrecargar el 
+diagrama.
+
+● Descripción estructurada en tabla
+Se utiliza un formato estandarizado con secciones como: actores, precondiciones, 
+flujo principal, flujos alternativos, datos, estímulos y respuestas. Facilita la 
+documentación y evita omisiones, ya que obliga a detallar cada aspecto relevante.
+
+● Diagrama de secuencia
+Representa gráficamente la interacción paso a paso entre actores y componentes del 
+sistema durante la ejecución del caso de uso. Permite visualizar el orden, la lógica 
+de la comunicación y los mensajes intercambiados.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+7. Estructura Detallada de la Descripción Textual (MHC-PMS)
+Tomando el ejemplo del caso de uso “Transferencia de datos” del sistema 
+MHC-PMS, se identifican y describen las siguientes secciones:
+
+● Actores:
+Lista de personas, sistemas u otros elementos externos que interactúan con el caso de 
+uso.
+
+Relevancia: Define quiénes tienen un papel activo y ayuda a establecer requisitos de 
+interfaz y permisos.
+
+● Descripción:
+Explicación general de la funcionalidad del caso de uso, incluyendo qué se hace y con 
+qué propósito.
+
+Relevancia: Proporciona contexto y objetivo, lo que ayuda a comprender la necesidad 
+del caso de uso.
+
+● Datos:
+Tipo y contenido de la información manipulada o transferida.
+
+Relevancia: Permite identificar qué entradas y salidas se gestionan, lo cual es clave 
+para el diseño de datos y seguridad.
+
+● Estímulos:
+Eventos o acciones que inician el caso de uso (por ejemplo, un comando de usuario).
+
+Relevancia: Especifica las condiciones de inicio, lo que ayuda a determinar disparadores 
+y dependencias.
+
+● Respuesta:
+Resultado o acción generada por el sistema tras ejecutar el caso de uso.
+
+Relevancia: Define el comportamiento esperado y sirve como base para la validación y 
+pruebas.
+
+● Comentarios (opcional pero presente en el ejemplo):
+Información adicional como restricciones, permisos o consideraciones especiales.
+
+Relevancia: Documenta condiciones de seguridad, reglas de negocio o aspectos que no 
+forman parte del flujo normal pero son críticos para la operación.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+8. Análisis de Caso de Uso Específico
+En "Ver Información del Paciente", el actor principal es la recepcionista
+médica. El flujo básico sería: la recepcionista solicita los datos → el
+sistema valida permisos → el sistema busca la información → se
+muestra en pantalla. El objetivo es consultar la ficha completa del
+paciente.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+9. Vínculo Crucial: Casos de Uso y Requisitos del Usuario
+Los casos de uso actúan como puente entre la comunicación con el
+usuario y la especificación técnica. Ayudan a validar que el sistema
+cubrirá los requisitos funcionales esperados, evitando malentendidos y
+asegurando que cada funcionalidad tiene un propósito claro.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+10. Ventajas Estratégicas del Modelado de Casos de Uso
+● Clarifica los requisitos funcionales.
+● Facilita la comunicación entre equipo técnico y usuarios.
+● Sirve como base para el diseño y las pruebas del sistema.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Parte 2: Modelos de Interacción (Diagramas de Secuencia)
+
+1. Objetivo y Enfoque
+Los diagramas de secuencia muestran cómo interactúan los objetos o
+componentes de un sistema en un orden temporal específico. A
+diferencia de los casos de uso, que son generales, estos se enfocan en
+el detalle de la comunicación paso a paso.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+2. Elementos Estructurales y Líneas de Vida
+En la parte superior se encuentran:
+● Actores u objetos: entidades que participan.
+● Nombre del rol o clase: especifica quién es cada uno.
+Las líneas punteadas (líneas de vida) representan la existencia
+del objeto en el tiempo y cuándo está activo.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+3. Interacciones, Mensajes y Activaciones
+Los mensajes se representan con flechas horizontales. El rectángulo
+sobre la línea de vida indica un periodo de activación, es decir, cuándo
+el objeto está ejecutando una operación. La longitud indica cuánto dura
+esa ejecución.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+4. Principio de Lectura y Flujo Temporal
+Se leen de arriba hacia abajo, siguiendo la secuencia cronológica. Esta
+convención evita confusión y asegura que todos interpreten el orden de
+los eventos de la misma manera.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+5. Información Adicional en Mensajes
+Puede incluir parámetros, condiciones o resultados. Ejemplo:
+buscarPaciente(id) aclara qué información se envía y por qué.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+6. Modelado de Alternativas y Condicionales
+Se usa el bloque alt (combined fragment) en UML. Las condiciones se
+escriben entre corchetes, como [si paciente existe] y [si paciente no
+existe], para indicar qué flujo se sigue.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+7. Análisis de Escenario Específico – Inicio Detallado
+En "Ver Información del Paciente", el actor Recepcionista envía el
+mensaje solicitarDatosPaciente(id) al objeto Sistema de Gestión. El
+parámetro relevante es el ID del paciente.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+8. Análisis – Proceso de Autorización
+El sistema envía un mensaje al módulo de seguridad para validar
+permisos. Si la autorización es exitosa, continúa con la búsqueda; si
+falla, devuelve un mensaje de error y termina la interacción.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+9. Análisis – Transferencia de Datos (Alternativas)
+Dos posibles caminos:
+● Transferencia exitosa al PRS.
+● Error en la transferencia (datos incompletos o fallo de conexión).
+Las condiciones dependen de la validación de datos y disponibilidad del sistema.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+10. Impacto Estratégico
+Permiten validar la lógica de interacción antes de programar, encontrar
+errores de diseño temprano y asegurar que las funcionalidades cumplan con lo 
+esperado por el usuario.
